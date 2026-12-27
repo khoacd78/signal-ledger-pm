@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.pem
+*.secret
+state.json
+bot.log
+bot.pid
+__pycache__/
+*.pyc
+.DS_Store
