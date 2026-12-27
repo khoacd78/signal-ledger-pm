@@ -1,12 +1,17 @@
 # Signal Ledger PM (`predicted-predictions-week-01`)
 
-Autonomous prediction market paper-trading bot for the seven-day Make.fun / predicted.gg race (`asset_class: "prediction"`, `MPPM(gamma = 10)` scoring, zero real money).
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/khoacd78/signal-ledger-pm/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/khoacd78/signal-ledger-pm/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
+Autonomous prediction market paper-trading bot for the seven-day [make.fun `predicted-predictions-week-01` competition](https://make.fun/bounty/predicted-predictions-week-01) on predicted.gg (`asset_class: "prediction"`, `MPPM(gamma = 10)` scoring, zero real money).
 
 ## Files
 
 - `PREDICTED.json` — cryptographic bind-by-receipt file linking this entry to fresh predicted.gg agent `@signal-ledger-pm` (`BTC-USD` far-below-touch `$1` resting limit order; never fills, keeping `out_of_class_fills == 0`).
 - `main.py` — network-isolated sandbox entrypoint (Python 3.13 stdlib only) that copies `PREDICTED.json` to `/output/PREDICTED.json` byte-identically.
 - `bot.py` — live autonomous prediction market trading bot (Python 3.13 stdlib only), tagging 100% of race orders `mf1.<commit8>.<n>`.
+- `.makefun/owner.json` — wallet ownership claim for make.fun intake verification.
 
 ## Strategy (`bot.py`)
 
